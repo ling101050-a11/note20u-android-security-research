@@ -1,0 +1,6 @@
+# 本地临时与缓存
+__pycache__/
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,120 @@
+﻿
+C:\Users\SuperUser\Downloads\kernel_test\note20u\out\n986\vmlinux.elf:	file format elf64-littleaarch64
+
+Disassembly of section .kernel:
+
+ffffff800808f29c <__arm64_sys_rt_sigreturn>:
+ffffff800808f438: 3941ba8b     	ldrb	w11, [x20, #0x6e]
+ffffff800808f43c: 9108c2e8     	add	x8, x23, #0x230
+ffffff800808f440: f940228a     	ldr	x10, [x20, #0x40]
+ffffff800808f444: d378dd09     	lsl	x9, x8, #8
+ffffff800808f448: 3728008b     	tbnz	w11, #0x5, 0xffffff800808f458 <__arm64_sys_rt_sigreturn+0x1bc>
+ffffff800808f44c: f940028c     	ldr	x12, [x20]
+ffffff800808f450: aa0803eb     	mov	x11, x8
+ffffff800808f454: 36d0004c     	tbz	w12, #0x1a, 0xffffff800808f45c <__arm64_sys_rt_sigreturn+0x1c0>
+ffffff800808f458: 8a89210b     	and	x11, x8, x9, asr #8
+ffffff800808f45c: b100216b     	adds	x11, x11, #0x8
+ffffff800808f460: 9a8a83ea     	csel	x10, xzr, x10, hi
+ffffff800808f464: da9f316b     	csinv	x11, x11, xzr, lo
+ffffff800808f468: fa0a017f     	sbcs	xzr, x11, x10
+ffffff800808f46c: 9a9f87eb     	cset	x11, ls
+ffffff800808f470: b400014b     	cbz	x11, 0xffffff800808f498 <__arm64_sys_rt_sigreturn+0x1fc>
+ffffff800808f474: f940228a     	ldr	x10, [x20, #0x40]
+ffffff800808f478: 8a892109     	and	x9, x8, x9, asr #8
+ffffff800808f47c: ea2a013f     	bics	xzr, x9, x10
+ffffff800808f480: 9a9f010b     	csel	x11, x8, xzr, eq
+ffffff800808f484: d503229f     	csdb
+ffffff800808f488: d503201f     	nop
+ffffff800808f48c: f9400168     	ldr	x8, [x11]
+ffffff800808f490: d503201f     	nop
+ffffff800808f494: 14000003     	b	0xffffff800808f4a0 <__arm64_sys_rt_sigreturn+0x204>
+ffffff800808f498: aa1f03e8     	mov	x8, xzr
+ffffff800808f49c: 128001b5     	mov	w21, #-0xe      // =-14
+ffffff800808f4a0: f91fdec8     	str	x8, [x22, #0x3fb8]
+ffffff800808f4a4: 9108e2e8     	add	x8, x23, #0x238
+ffffff800808f4a8: 3941ba8b     	ldrb	w11, [x20, #0x6e]
+ffffff800808f4ac: d378dd09     	lsl	x9, x8, #8
+ffffff800808f4b0: f940228a     	ldr	x10, [x20, #0x40]
+ffffff800808f4b4: 3728008b     	tbnz	w11, #0x5, 0xffffff800808f4c4 <__arm64_sys_rt_sigreturn+0x228>
+ffffff800808f4b8: f940028c     	ldr	x12, [x20]
+ffffff800808f4bc: aa0803eb     	mov	x11, x8
+ffffff800808f4c0: 36d0004c     	tbz	w12, #0x1a, 0xffffff800808f4c8 <__arm64_sys_rt_sigreturn+0x22c>
+ffffff800808f4c4: 8a89210b     	and	x11, x8, x9, asr #8
+ffffff800808f4c8: b100216b     	adds	x11, x11, #0x8
+ffffff800808f4cc: 9a8a83ea     	csel	x10, xzr, x10, hi
+ffffff800808f4d0: da9f316b     	csinv	x11, x11, xzr, lo
+ffffff800808f4d4: fa0a017f     	sbcs	xzr, x11, x10
+ffffff800808f4d8: 9a9f87eb     	cset	x11, ls
+ffffff800808f4dc: b400014b     	cbz	x11, 0xffffff800808f504 <__arm64_sys_rt_sigreturn+0x268>
+ffffff800808f4e0: f940228a     	ldr	x10, [x20, #0x40]
+ffffff800808f4e4: 8a892109     	and	x9, x8, x9, asr #8
+ffffff800808f4e8: ea2a013f     	bics	xzr, x9, x10
+ffffff800808f4ec: 9a9f010b     	csel	x11, x8, xzr, eq
+ffffff800808f4f0: d503229f     	csdb
+ffffff800808f4f4: d503201f     	nop
+ffffff800808f4f8: f9400168     	ldr	x8, [x11]
+ffffff800808f4fc: d503201f     	nop
+ffffff800808f500: 14000003     	b	0xffffff800808f50c <__arm64_sys_rt_sigreturn+0x270>
+ffffff800808f504: aa1f03e8     	mov	x8, xzr
+ffffff800808f508: 128001b5     	mov	w21, #-0xe      // =-14
+ffffff800808f50c: f91fe2c8     	str	x8, [x22, #0x3fc0]
+ffffff800808f510: 910902e8     	add	x8, x23, #0x240
+ffffff800808f514: 3941ba8b     	ldrb	w11, [x20, #0x6e]
+ffffff800808f518: d378dd09     	lsl	x9, x8, #8
+ffffff800808f51c: f940228a     	ldr	x10, [x20, #0x40]
+ffffff800808f520: 3728008b     	tbnz	w11, #0x5, 0xffffff800808f530 <__arm64_sys_rt_sigreturn+0x294>
+ffffff800808f524: f940028c     	ldr	x12, [x20]
+ffffff800808f528: aa0803eb     	mov	x11, x8
+ffffff800808f52c: 36d0004c     	tbz	w12, #0x1a, 0xffffff800808f534 <__arm64_sys_rt_sigreturn+0x298>
+ffffff800808f530: 8a89210b     	and	x11, x8, x9, asr #8
+ffffff800808f534: b100216b     	adds	x11, x11, #0x8
+ffffff800808f538: 9a8a83ea     	csel	x10, xzr, x10, hi
+ffffff800808f53c: da9f316b     	csinv	x11, x11, xzr, lo
+ffffff800808f540: fa0a017f     	sbcs	xzr, x11, x10
+ffffff800808f544: 9a9f87eb     	cset	x11, ls
+ffffff800808f548: b400014b     	cbz	x11, 0xffffff800808f570 <__arm64_sys_rt_sigreturn+0x2d4>
+ffffff800808f54c: f940228a     	ldr	x10, [x20, #0x40]
+ffffff800808f550: 8a892109     	and	x9, x8, x9, asr #8
+ffffff800808f554: ea2a013f     	bics	xzr, x9, x10
+ffffff800808f558: 9a9f010b     	csel	x11, x8, xzr, eq
+ffffff800808f55c: d503229f     	csdb
+ffffff800808f560: d503201f     	nop
+ffffff800808f564: f9400168     	ldr	x8, [x11]
+ffffff800808f568: d503201f     	nop
+ffffff800808f56c: 14000003     	b	0xffffff800808f578 <__arm64_sys_rt_sigreturn+0x2dc>
+ffffff800808f570: aa1f03e8     	mov	x8, xzr
+ffffff800808f574: 128001b5     	mov	w21, #-0xe      // =-14
+ffffff800808f578: 12800009     	mov	w9, #-0x1       // =-1
+ffffff800808f57c: aa1303e0     	mov	x0, x19
+ffffff800808f580: aa1403e1     	mov	x1, x20
+ffffff800808f584: f91fe6c8     	str	x8, [x22, #0x3fc8]
+ffffff800808f588: b93fdac9     	str	w9, [x22, #0x3fd8]
+ffffff800808f58c: 97fff366     	bl	0xffffff800808c324 <valid_user_regs>
+ffffff800808f590: 7100001f     	cmp	w0, #0x0
+ffffff800808f594: 1a9f17e8     	cset	w8, eq
+ffffff800808f598: 2a0802a8     	orr	w8, w21, w8
+ffffff800808f59c: 35ffea88     	cbnz	w8, 0xffffff800808f2ec <__arm64_sys_rt_sigreturn+0x50>
+ffffff800808f5a0: 910942e1     	add	x1, x23, #0x250
+ffffff800808f5a4: f2400c3f     	tst	x1, #0xf
+ffffff800808f5a8: 54ffea21     	b.ne	0xffffff800808f2ec <__arm64_sys_rt_sigreturn+0x50>
+ffffff800808f5ac: 5290000e     	mov	w14, #0x8000    // =32768
+ffffff800808f5b0: 528a402f     	mov	w15, #0x5201    // =20993
+ffffff800808f5b4: 528a8032     	mov	w18, #0x5401    // =21505
+ffffff800808f5b8: 52900028     	mov	w8, #0x8001     // =32769
+ffffff800808f5bc: 5288a020     	mov	w0, #0x4501     // =17665
+ffffff800808f5c0: d00195ac     	adrp	x12, 0xffffff800b345000 <reset_devices>
+ffffff800808f5c4: aa1f03f8     	mov	x24, xzr
+ffffff800808f5c8: aa1f03f5     	mov	x21, xzr
+ffffff800808f5cc: aa1f03e5     	mov	x5, xzr
+ffffff800808f5d0: 2a1f03e4     	mov	w4, wzr
+ffffff800808f5d4: 914042eb     	add	x11, x23, #0x10, lsl #12 // =0x10000
+ffffff800808f5d8: 52820007     	mov	w7, #0x1000     // =4096
+ffffff800808f5dc: 128001ad     	mov	w13, #-0xe      // =-14
+ffffff800808f5e0: 72a8ca0e     	movk	w14, #0x4650, lsl #16
+ffffff800808f5e4: 72a8aa6f     	movk	w15, #0x4553, lsl #16
+ffffff800808f5e8: 72a8ab12     	movk	w18, #0x4558, lsl #16
+ffffff800808f5ec: 72a8ca08     	movk	w8, #0x4650, lsl #16
+ffffff800808f5f0: 72aa6ac0     	movk	w0, #0x5356, lsl #16
+ffffff800808f5f4: d00195aa     	adrp	x10, 0xffffff800b345000 <reset_devices>
+ffffff800808f5f8: 52820003     	mov	w3, #0x1000     // =4096
+ffffff800808f5fc: 9117e18c     	add	x12, x12, #0x5f8
